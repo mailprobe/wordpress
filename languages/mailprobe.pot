@@ -26,7 +26,7 @@ msgstr ""
 
 #. Description of the plugin
 #: mailprobe.php
-msgid "Refuses registrations with an email address that cannot receive emails or is disposable, and flags WooCommerce orders whose billing email has the same problem. Checks by MailProbe, hosted in the EU (France)."
+msgid "Refuses registrations with an email address that cannot receive emails or is disposable, and flags WooCommerce orders whose billing email has the same problem. Checks by MailProbe, hosted in the EU."
 msgstr ""
 
 #. Author of the plugin

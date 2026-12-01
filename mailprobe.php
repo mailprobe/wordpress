@@ -2,7 +2,7 @@
 /**
  * Plugin Name:          MailProbe – Stop Fake Signups
  * Plugin URI:           https://mailprobe.dev/
- * Description:          Refuses registrations with an email address that cannot receive emails or is disposable, and flags WooCommerce orders whose billing email has the same problem. Checks by MailProbe, hosted in the EU (France).
+ * Description:          Refuses registrations with an email address that cannot receive emails or is disposable, and flags WooCommerce orders whose billing email has the same problem. Checks by MailProbe, hosted in the EU.
  * Version:              0.1.5
  * Requires at least:    6.5
  * Requires PHP:         7.4

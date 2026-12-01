@@ -34,7 +34,7 @@ The plugin is free. Each check uses one MailProbe credit. A MailProbe account co
 
 = Privacy =
 
-MailProbe is run by Iris Digital and hosted in the EU (France). Addresses sent for a check are processed in real time and not stored once the check is done. The plugin adds a suggested paragraph to your site's privacy policy page (Settings > Privacy).
+MailProbe is run by Iris Digital and hosted in the EU. Addresses sent for a check are processed in real time and not stored once the check is done. The plugin adds a suggested paragraph to your site's privacy policy page (Settings > Privacy).
 
 == External services ==
 

@@ -1,6 +1,6 @@
 # MailProbe for WordPress and WooCommerce
 
-Refuses sign-ups with an email address that cannot receive emails or is disposable, and flags WooCommerce orders whose billing email has the same problem. The checks are made by [MailProbe](https://mailprobe.dev), an email verification API hosted in the EU (France).
+Refuses sign-ups with an email address that cannot receive emails or is disposable, and flags WooCommerce orders whose billing email has the same problem. The checks are made by [MailProbe](https://mailprobe.dev), an email verification API hosted in the EU.
 
 The user documentation is [`readme.txt`](readme.txt), in the format of the WordPress.org plugin directory.
 

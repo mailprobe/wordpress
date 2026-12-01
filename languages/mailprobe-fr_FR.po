@@ -26,8 +26,8 @@ msgstr "https://mailprobe.dev/"
 
 #. Description of the plugin
 #: mailprobe.php
-msgid "Refuses registrations with an email address that cannot receive emails or is disposable, and flags WooCommerce orders whose billing email has the same problem. Checks by MailProbe, hosted in the EU (France)."
-msgstr "Refuse les inscriptions dont l’adresse e-mail ne peut pas recevoir d’e-mails ou est jetable, et signale les commandes WooCommerce dont l’e-mail de facturation a le même problème. Vérifications par MailProbe, hébergé dans l’UE (France)."
+msgid "Refuses registrations with an email address that cannot receive emails or is disposable, and flags WooCommerce orders whose billing email has the same problem. Checks by MailProbe, hosted in the EU."
+msgstr "Refuse les inscriptions dont l’adresse e-mail ne peut pas recevoir d’e-mails ou est jetable, et signale les commandes WooCommerce dont l’e-mail de facturation a le même problème. Vérifications par MailProbe, hébergé en France."
 
 #. Author of the plugin
 #: mailprobe.php
