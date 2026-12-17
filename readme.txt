@@ -2,7 +2,7 @@
 Contributors: mailprobe, jamalofski
 Tags: fake registration, spam registration, disposable email, email verification, woocommerce
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 0.1.6
 License: GPLv2 or later
@@ -97,6 +97,7 @@ Yes. The network's sign-up page (wp-signup.php) is checked like the registration
 
 = 0.1.6 =
 * The plugin calls the MailProbe API at its own address, https://api.mailprobe.dev. Nothing changes in the settings, and sites still on 0.1.5 keep working.
+* Tested up to WordPress 7.2.
 
 = 0.1.5 =
 * Multisite: the network's sign-up page (wp-signup.php) is checked too, with the settings of the main site. Up to 0.1.4, sign-ups on a multisite network went through unchecked.
