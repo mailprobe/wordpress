@@ -8,7 +8,7 @@
 defined( 'ABSPATH' ) || exit;
 
 /**
- * Talks to https://mailprobe.dev/api/v1 with the site's API key.
+ * Talks to https://api.mailprobe.dev/v1 with the site's API key.
  *
  * Every failure comes back as a WP_Error whose code says what to do about it:
  * the callers never block anyone on an error, they let the visitor through.

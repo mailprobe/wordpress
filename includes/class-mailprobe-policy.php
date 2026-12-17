@@ -9,7 +9,7 @@
 defined( 'ABSPATH' ) || exit;
 
 /**
- * Pure functions over a MailProbe result (the `/api/v1/verify` entry): no HTTP,
+ * Pure functions over a MailProbe result (the `/v1/verify` entry): no HTTP,
  * no database, so the rules can be read and tested on their own.
  */
 class MailProbe_Policy {

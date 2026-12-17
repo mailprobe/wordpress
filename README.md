@@ -30,7 +30,7 @@ Rules that do not change with settings:
 ## Configuration constants
 
 - `MAILPROBE_API_KEY`: the API key, instead of the settings page.
-- `MAILPROBE_API_BASE`: the API root, `https://mailprobe.dev/api/v1` by default. Only for tests.
+- `MAILPROBE_API_BASE`: the API root, `https://api.mailprobe.dev/v1` by default. Only for tests.
 
 ## Development
 

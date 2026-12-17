@@ -4,7 +4,7 @@ Tags: fake registration, spam registration, disposable email, email verification
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.1.5
+Stable tag: 0.1.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -38,7 +38,7 @@ MailProbe is run by Iris Digital and hosted in the EU. Addresses sent for a chec
 
 == External services ==
 
-This plugin relies on MailProbe (https://mailprobe.dev), an email verification service run by Iris Digital, France. It is what decides whether an address can receive emails.
+This plugin relies on MailProbe (https://mailprobe.dev), an email verification service run by Iris Digital, France. It is what decides whether an address can receive emails. The plugin calls its API, at https://api.mailprobe.dev.
 
 What is sent, and when:
 
@@ -94,6 +94,9 @@ Yes. The network's sign-up page (wp-signup.php) is checked like the registration
 4. The settings page: API key and credit balance, registration rules, order checks and activity.
 
 == Changelog ==
+
+= 0.1.6 =
+* The plugin calls the MailProbe API at its own address, https://api.mailprobe.dev. Nothing changes in the settings, and sites still on 0.1.5 keep working.
 
 = 0.1.5 =
 * Multisite: the network's sign-up page (wp-signup.php) is checked too, with the settings of the main site. Up to 0.1.4, sign-ups on a multisite network went through unchecked.
